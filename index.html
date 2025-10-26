@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empowering the Nation | Skills Training in Johannesburg</title>
+    <meta name="description" content="Affordable training courses for domestic workers and gardeners in Johannesburg. Empowering the Nation helps build skills, growth and opportunities.">
+    <meta name="keywords" content="domestic worker training, gardener courses Johannesburg, skills training South Africa">
+    <meta property="og:title" content="Empowering the Nation">
+    <meta property="og:description" content="Professional training for domestic workers and gardeners in Johannesburg.">
+    <meta property="og:image" content="https://www.empoweringthenation.org/logo.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --gold: #D4AF37;
+            --deep-green: #1F7A4C;
+            --off-white: #FAFBFC;
+            --text-dark: #1a1a1a;
+            --text-gray: #666;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--off-white);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--deep-green);
+        }
+
+        
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo {
+            width: 50px;
+            height: 50px;
+            background-color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            font-size: 24px;
+        }
+
+        .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--deep-green);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--gold);
+        }
+
+        
+        .hero {
+            background: linear-gradient(135deg, var(--deep-green) 0%, #155d3a 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s;
+            min-height: 48px;
+            line-height: 48px;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+
+        .btn-primary {
+            background-color: var(--gold);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #c29d2e;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--deep-green);
+            border: 2px solid var(--deep-green);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--deep-green);
+            color: white;
+        }
+
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            color: var(--deep-green);
+        }
+
+    
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+        }
+
+        .course-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .course-info {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            color: var(--text-gray);
+            font-size: 0.9rem;
+        }
+
+        .course-fee {
+            font-size: 1.5rem;
+            color: var(--gold);
+            font-weight: 700;
+            margin: 1rem 0;
+        }
+
+        .course-description {
+            color: var(--text-gray);
+            margin-bottom: 1.5rem;
+        }
+
+        
+        .calculator-container {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .course-checkbox {
+            display: block;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            background: var(--off-white);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .course-checkbox:hover {
+            background: #f0f0f0;
+        }
+
+        .course-checkbox input {
+            margin-right: 1rem;
+            cursor: pointer;
+            width: 20px;
+            height: 20px;
+        }
+
+        .course-checkbox label {
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .calculator-summary {
+            background: var(--off-white);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            font-size: 1rem;
+        }
+
+        .summary-row.total {
+            border-top: 2px solid var(--deep-green);
+            margin-top: 1rem;
+            padding-top: 1rem;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--deep-green);
+        }
+
+        .discount-info {
+            background: #fff3cd;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #856404;
+        }
+
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--deep-green);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .venue-item {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .venue-item:last-child {
+            border-bottom: none;
+        }
+
+        .venue-item h4 {
+            margin-bottom: 0.5rem;
+        }
+
+        .venue-item p {
+            color: var(--text-gray);
+            margin-bottom: 0.5rem;
+        }
+
+        .venue-item a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .venue-item a:hover {
+            text-decoration: underline;
+        }
+
+        
+        footer {
+            background: var(--deep-green);
+            color: white;
+            padding: 3rem 2rem 1rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section p,
+        .footer-section a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.7);
+        }
+
+        
+        .page-section {
+            display: none;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .courses-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    
+   <nav>
+    <div class="nav-container">
+        <div class="logo-container">
+            <div class="logo">
+                <img src="images/Lion logo.png" alt="Empowering the Nation Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            </div>
+            <span class="logo-text">Empowering the Nation</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+            <li><a href="#" class="nav-link" data-page="courses">Courses</a></li>
+            <li><a href="#" class="nav-link" data-page="calculator">Calculator</a></li>
+            <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    
+    <div id="home" class="page-section active">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Empowering the Nation</h1>
+                <p>Building skills, growth, and opportunities for domestic workers and gardeners in Johannesburg. Professional training that transforms lives.</p>
+                <a href="#" class="btn btn-primary" data-page="courses">View Courses</a>
+            </div>
+        </section>
+
+        <div class="container">
+            <h2 class="section-title">About Our Training Programs</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem; font-size: 1.1rem; color: var(--text-gray);">
+                Founded by Precious Radebe, Empowering the Nation offers affordable, high-quality training courses designed to enhance skills and create opportunities for domestic workers and gardeners across Johannesburg.
+            </p>
+
+            <div class="courses-grid">
+                <div class="course-card">
+                    <h3>Six-Month Courses</h3>
+                    <p>Comprehensive training programs including First Aid, Sewing, Landscaping, and Life Skills. Perfect for building a strong foundation in your chosen field.</p>
+                    <p class="course-fee">R1,500 per course</p>
+                    <a href="#" class="btn btn-secondary" data-page="courses">Learn More</a>
+                </div>
+                <div class="course-card">
+                    <h3>Six-Week Courses</h3>
+                    <p>Focused, intensive programs in Child Minding, Cooking, and Garden Maintenance. Ideal for quick skill development and career advancement.</p>
+                    <p class="course-fee">R750 per course</p>
+                    <a href="#" class="btn btn-secondary" data-page="courses">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="courses" class="page-section">
+        <div class="container">
+            <h2 class="section-title">Our Training Courses</h2>
+            
+            <h3 style="color: var(--deep-green); margin-bottom: 2rem;">Six-Month Courses (R1,500 each)</h3>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <h3>First Aid</h3>
+                    <div class="course-info">
+                        <span> 6 months</span>
+                    </div>
+                    <p class="course-fee">R1,500</p>
+                    <p class="course-description">Learn essential first aid skills to provide emergency care and potentially save lives.</p>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">Comprehensive training in CPR, wound care, emergency response, and basic life support techniques.</p>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;" data-page="calculator">Enrol Now</a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Sewing</h3>
+                    <div class="course-info">
+                        <span>⏱️ 6 months</span>
+                    </div>
+                    <p class="course-fee">R1,500</p>
+                    <p class="course-description">Master sewing techniques from basic repairs to creating garments.</p>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">Learn pattern reading, machine operation, alterations, and garment construction.</p>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;" data-page="calculator">Enrol Now</a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Landscaping</h3>
+                    <div class="course-info">
+                        <span> 6 months</span>
+                    </div>
+                    <p class="course-fee">R1,500</p>
+                    <p class="course-description">Develop skills in garden design, plant care, and outdoor maintenance.</p>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">Training includes garden planning, plant identification, irrigation, and landscape maintenance.</p>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;" data-page="calculator">Enrol Now</a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Life Skills</h3>
+                    <div class="course-info">
+                        <span> 6 months</span>
+                    </div>
+                    <p class="course-fee">R1,500</p>
+                    <p class="course-description">Build essential life and professional skills for personal development.</p>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">Cover communication, time management, financial literacy, and workplace readiness.</p>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;" data-page="calculator">Enrol Now</a>
+                </div>
+            </div>
+
+            <h3 style="color: var(--deep-green); margin: 3rem 0 2rem;">Six-Week Courses (R750 each)</h3>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <h3>Child Minding</h3>
+                    <div class="course-info">
+                        <span>6 weeks</span>
+                    </div>
+                    <p class="course-fee">R750</p>
+                    <p class="course-description">Learn professional childcare techniques and child development basics.</p>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">Includes child safety, nutrition, age-appropriate activities, and emergency procedures.</p>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;" data-page="calculator">Enrol Now</a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Cooking</h3>
+                    <div class="course-info">
+                        <span> 6 weeks</span>
+                    </div>
+                    <p class="course-fee">R750</p>
+                    <p class="course-description">Develop culinary skills from basic cooking to meal planning.</p>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">Learn food safety, nutrition, meal preparation, and various cooking techniques.</p>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;" data-page="calculator">Enrol Now</a>
+                </div>
+
+                <div class="course-card">
+                    <h3>Garden Maintenance</h3>
+                    <div class="course-info">
+                        <span> 6 weeks</span>
+                    </div>
+                    <p class="course-fee">R750</p>
+                    <p class="course-description">Essential skills for maintaining beautiful gardens and outdoor spaces.</p>
+                    <p style="color: var(--text-gray); font-size: 0.9rem;">Learn pruning, lawn care, pest control, and seasonal garden maintenance.</p>
+                    <a href="#" class="btn btn-primary" style="margin-top: 1rem;" data-page="calculator">Enrol Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="calculator" class="page-section">
+        <div class="container">
+            <h2 class="section-title">Course Fee Calculator</h2>
+            
+            <div class="calculator-container">
+                <h3 style="margin-bottom: 1.5rem; color: var(--deep-green);">Select Your Courses</h3>
+                
+                <div class="discount-info">
+                    <strong>Discounts Available:</strong><br>
+                    • 5% off for 2 courses<br>
+                    • 10% off for 3 courses<br>
+                    • 15% off for 4 or more courses
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <h4 style="color: var(--deep-green); margin-bottom: 1rem;">Six-Month Courses (R1,500 each)</h4>
+                    <label class="course-checkbox">
+                        <input type="checkbox" class="course-select" data-fee="1500" data-name="First Aid">
+                        <span>First Aid - R1,500</span>
+                    </label>
+                    <label class="course-checkbox">
+                        <input type="checkbox" class="course-select" data-fee="1500" data-name="Sewing">
+                        <span>Sewing - R1,500</span>
+                    </label>
+                    <label class="course-checkbox">
+                        <input type="checkbox" class="course-select" data-fee="1500" data-name="Landscaping">
+                        <span>Landscaping - R1,500</span>
+                    </label>
+                    <label class="course-checkbox">
+                        <input type="checkbox" class="course-select" data-fee="1500" data-name="Life Skills">
+                        <span>Life Skills - R1,500</span>
+                    </label>
+
+                    <h4 style="color: var(--deep-green); margin: 2rem 0 1rem;">Six-Week Courses (R750 each)</h4>
+                    <label class="course-checkbox">
+                        <input type="checkbox" class="course-select" data-fee="750" data-name="Child Minding">
+                        <span>Child Minding - R750</span>
+                    </label>
+                    <label class="course-checkbox">
+                        <input type="checkbox" class="course-select" data-fee="750" data-name="Cooking">
+                        <span>Cooking - R750</span>
+                    </label>
+                    <label class="course-checkbox">
+                        <input type="checkbox" class="course-select" data-fee="750" data-name="Garden Maintenance">
+                        <span>Garden Maintenance - R750</span>
+                    </label>
+                </div>
+
+                <div class="calculator-summary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">R0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Discount (<span id="discount-percent">0</span>%):</span>
+                        <span id="discount-amount">R0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>After Discount:</span>
+                        <span id="after-discount">R0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>VAT (15%):</span>
+                        <span id="vat-amount">R0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="total-amount">R0.00</span>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" style="width: 100%; margin-top: 2rem;" onclick="alert('Thank you for your interest! Please contact us to complete your enrolment.')">Proceed to Enrolment</button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="contact" class="page-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--deep-green);">Send us a Message</h3>
+                    <form onsubmit="event.preventDefault(); alert('Thank you for your message! We will get back to you soon.');">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--deep-green);">Our Venues</h3>
+                    
+                    <div class="venue-item">
+                        <h4>Johannesburg Central</h4>
+                        <p>📍 123 Main Street, Johannesburg CBD, 2001</p>
+                        <p>📞 011 123 4567</p>
+                        <a href="https://maps.google.com/?q=Johannesburg+Central" target="_blank">View on Google Maps →</a>
+                    </div>
+
+                    <div class="venue-item">
+                        <h4>Sandton</h4>
+                        <p>📍 456 Rivonia Road, Sandton, 2196</p>
+                        <p>📞 011 234 5678</p>
+                        <a href="https://maps.google.com/?q=Sandton+Johannesburg" target="_blank">View on Google Maps →</a>
+                    </div>
+
+                    <div class="venue-item">
+                        <h4>Soweto</h4>
+                        <p>📍 789 Vilakazi Street, Soweto, 1804</p>
+                        <p>📞 011 345 6789</p>
+                        <a href="https://maps.google.com/?q=Soweto+Johannesburg" target="_blank">View on Google Maps →</a>
+                    </div>
+
+                    <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #eee;">
+                        <p><strong>Email:</strong> info@empoweringthenation.org</p>
+                        <p><strong>Hours:</strong> Monday - Friday, 8:00 AM - 5:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Empowering the Nation</h4>
+                <p>Building skills, growth, and opportunities for domestic workers and gardeners in Johannesburg.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#" data-page="home">Home</a>
+                <a href="#" data-page="courses">Our Courses</a>
+                <a href="#" data-page="calculator">Fee Calculator</a>
+                <a href="#" data-page="contact">Contact Us</a>
+            </div>
+
+            <div class="footer-section">
+                <h4>Our Venues</h4>
+                <p><strong>Johannesburg Central</strong><br>123 Main Street, JHB CBD, 2001</p>
+                <p><strong>Sandton</strong><br>456 Rivonia Road, Sandton, 2196</p>
+                <p><strong>Soweto</strong><br>789 Vilakazi Street, Soweto, 1804</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <p>📞 011 123 4567</p>
+                <p>✉️ info@empoweringthenation.org</p>
+                <p>⏰ Mon-Fri: 8:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Empowering the Nation. All rights reserved. | Founded by Precious Radebe</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        const navLinks = document.querySelectorAll('.nav-link');
+        const pages = document.querySelectorAll('.page-section');
+
+        function showPage(pageName) {
+            
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+
+            
+            const selectedPage = document.getElementById(pageName);
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+            }
+
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.dataset.page === pageName) {
+                    link.classList.add('active');
+                }
+            });
+
+            
+            window.scrollTo(0, 0);
+        }
+
+        
+        document.querySelectorAll('[data-page]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageName = link.dataset.page;
+                showPage(pageName);
+            });
+        });
+
+        
+        const courseCheckboxes = document.querySelectorAll('.course-select');
+        const subtotalEl = document.getElementById('subtotal');
+        const discountPercentEl = document.getElementById('discount-percent');
+        const discountAmountEl = document.getElementById('discount-amount');
+        const afterDiscountEl = document.getElementById('after-discount');
+        const vatAmountEl = document.getElementById('vat-amount');
+        const totalAmountEl = document.getElementById('total-amount');
+
+        function calculateTotal() {
+            let subtotal = 0;
+            let courseCount = 0;
+
+            
+            courseCheckboxes.forEach(checkbox => {
+                if (checkbox.checked) {
+                    subtotal += parseFloat(checkbox.dataset.fee);
+                    courseCount++;
+                }
+            });
+
+            
+            let discountPercent = 0;
+            if (courseCount === 2) {
+                discountPercent = 5;
+            } else if (courseCount === 3) {
+                discountPercent = 10;
+            } else if (courseCount >= 4) {
+                discountPercent = 15;
+            }
+
+            
+            const discountAmount = subtotal * (discountPercent / 100);
+            const afterDiscount = subtotal - discountAmount;
+            const vatAmount = afterDiscount * 0.15;
+            const total = afterDiscount + vatAmount;
+
+            
+            subtotalEl.textContent = 'R' + subtotal.toFixed(2);
+            discountPercentEl.textContent = discountPercent;
+            discountAmountEl.textContent = '-R' + discountAmount.toFixed(2);
+            afterDiscountEl.textContent = 'R' + afterDiscount.toFixed(2);
+            vatAmountEl.textContent = 'R' + vatAmount.toFixed(2);
+            totalAmountEl.textContent = 'R' + total.toFixed(2);
+        }
+
+        
+        courseCheckboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', calculateTotal);
+        });
+
+        
+        calculateTotal();
+    </script>
+</body>
+</html>
